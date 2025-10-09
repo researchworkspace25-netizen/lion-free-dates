@@ -1,0 +1,100 @@
+/* Import Nunito font */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+/* Container for whole dashboard */
+.dashboard-container {
+  font-family: "Nunito", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+  background-color: #ffffff; /* optional light background */
+}
+
+/* Logo at the top */
+.dashboard-logo {
+  width: 120px; /* adjust as needed */
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* Main heading */
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Customer selection and buttons */
+select, button, input {
+  font-family: "Nunito", sans-serif;
+  font-size: 18px;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons hover effect */
+button {
+  cursor: pointer;
+  background-color: #255026;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Special buttons */
+button[style*="background-color: red"] {
+  background-color: rgb(113, 5, 5);
+}
+
+/* Table styling */
+table {
+  font-family: "Nunito", sans-serif;
+  font-size: 18px;
+  border-collapse: collapse;
+  margin-top: 20px;
+  width: 90%;
+  max-width: 900px;
+  text-align: center;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+}
+
+/* Links */
+a {
+  font-family: "Nunito", sans-serif;
+  font-size: 18px;
+  color: #007BFF;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Modal */
+div[style*="position: fixed"] {
+  font-family: "Nunito", sans-serif;
+  font-size: 18px;
+}
+
+ul {
+  padding-left: 0;
+  list-style: none;
+}

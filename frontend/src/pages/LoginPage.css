@@ -1,0 +1,120 @@
+  /* Import Nunito font */
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+  /* Global font */
+  * {
+    font-family: "Nunito", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body, html {
+    height: 100%;
+  }
+
+  /* Full-page container with gradient overlay */
+  .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.4), 
+        rgba(0, 0, 0, 0.4)
+      ),
+  }
+  .login-container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("/lidates.png") no-repeat center center/cover;
+    opacity: 0.5; 
+    background-blend-mode: darken;
+    z-index: 0;
+  }
+  /* Login card */
+  .login-box {
+    background-color: rgba(255, 255, 255, 0.85); /* semi-transparent */
+    padding: 45px 35px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .login-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 50px 75px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Logo */
+  .login-logo {
+    width: 150px;
+    margin-bottom: 20px;
+  }
+
+  /* Heading */
+  .login-box h1 {
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: 700;
+    font-size: 28px;
+  }
+
+  /* Form */
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  /* Inputs */
+  .login-form input {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .login-form input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+  }
+
+  /* Button */
+  .login-form button {
+    background-color: #ac0404;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+
+  .login-form button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+  }
+
+  /* Responsive */
+  @media (max-width: 480px) {
+    .login-box {
+      padding: 35px 25px;
+    }
+    .login-logo {
+      width: 120px;
+      
+    }
+    .login-box h1 {
+      font-size: 24px;
+    }
+  }
